@@ -1,0 +1,1204 @@
+[
+  {
+    "id": "shankarabharanam",
+    "nameTe": "శంకరాభరణం",
+    "nameLatin": "Shankarabharanam",
+    "melakarta": 29,
+    "arohanam": "S R2 G3 M1 P D2 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D2 N3 Ṡ",
+      "P D2 N3 Ṡ",
+      "G3 M1 P D2 N3 Ṡ"
+    ],
+    "description": {
+      "en": "The 29th melakarta: a broad, steady scale with a clear ascent and a characteristic descending sweep. It anchors many padams and ragas of a calm, expansive mood.",
+      "te": "29వ మేళకర్త. విశాలమైన, ప్రశాంత భావం కలిగిన రాగం; అనేక పదాలకు మూలం."
+    }
+  },
+  {
+    "id": "kalyani",
+    "nameTe": "కల్యాణి",
+    "nameLatin": "Kalyani",
+    "melakarta": 65,
+    "arohanam": "S R2 G3 M2 P D2 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M2 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M2 P D2 N3 Ṡ",
+      "P D2 N3 Ṡ",
+      "N3 Ṡ R2 G3 M2 P"
+    ],
+    "description": {
+      "en": "The 65th melakarta, with a luminous tivra madhyamam. Its phrases open upwards and linger on the upper notes.",
+      "te": "65వ మేళకర్త; తీవ్ర మధ్యమంతో ప్రకాశించే రాగం. ఊర్ధ్వ స్వరాలలో విస్తరించే ప్రయోగాలు."
+    }
+  },
+  {
+    "id": "kharaharapriya",
+    "nameTe": "ఖరహరప్రియ",
+    "nameLatin": "Kharaharapriya",
+    "melakarta": 22,
+    "arohanam": "S R2 G2 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "R2 G2 M1 P D2 N2"
+    ],
+    "description": {
+      "en": "The 22nd melakarta: warm and close-grained, with strong chatushruti intervals and a firm descent.",
+      "te": "22వ మేళకర్త; ఆత్మీయమైన, గట్టి స్వరక్రమం కలిగిన రాగం."
+    }
+  },
+  {
+    "id": "mayamalavagowla",
+    "nameTe": "మాయామాళవగౌళ",
+    "nameLatin": "Mayamalavagowla",
+    "melakarta": 15,
+    "arohanam": "S R1 G3 M1 P D1 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D1 P M1 G3 R1 S",
+    "phrases": [
+      "S R1 G3 M1 P D1 N3 Ṡ",
+      "P D1 N3 Ṡ",
+      "G3 M1 P D1 N3 Ṡ"
+    ],
+    "description": {
+      "en": "The 15th melakarta and the first scale taught in Carnatic music; symmetrical, with shuddha rishabham and shuddha dhaivatam.",
+      "te": "15వ మేళకర్త; కర్ణాటక సంగీతంలో మొదట నేర్పే రాగం; శుద్ధ రిషభ, శుద్ధ ధైవత స్వరాలు."
+    }
+  },
+  {
+    "id": "harikambhoji",
+    "nameTe": "హరికాంభోజి",
+    "nameLatin": "Harikambhoji",
+    "melakarta": 28,
+    "arohanam": "S R2 G3 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "N2 Ṡ R2 G3 M1"
+    ],
+    "description": {
+      "en": "The 28th melakarta, a dignified scale with a bright upper half; the parent of many common janya ragas.",
+      "te": "28వ మేళకర్త; గంభీర భావం, ప్రకాశవంతమైన ఊర్ధ్వ భాగం; అనేక జన్య రాగాల మూలం."
+    }
+  },
+  {
+    "id": "kambhoji",
+    "nameTe": "కాంభోజి",
+    "nameLatin": "Kambhoji",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 G3 M1 P D2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D2 Ṡ",
+      "Ṡ N2 D2 P M1 G3 R2 S",
+      "P D2 Ṡ N2 D2 P"
+    ],
+    "description": {
+      "en": "A grand janya of Harikambhoji, often sung with a wide, heroic gait and long phrases on panchamam.",
+      "te": "హరికాంభోజి జన్య రాగం; విశాల, వీర భావంతో పంచమంపై దీర్ఘ ప్రయోగాలు."
+    }
+  },
+  {
+    "id": "bhairavi",
+    "nameTe": "భైరవి",
+    "nameLatin": "Bhairavi",
+    "melakarta": null,
+    "janyaOf": "natabhairavi",
+    "arohanam": "S R2 G2 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Natabhairavi, deeply expressive and often used for the closing piece of a concert.",
+      "te": "నటభైరవి జన్య రాగం; భావపూర్ణమైన ప్రయోగాలు, సభ ముగింపు కీర్తనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "todi",
+    "nameTe": "తోడి",
+    "nameLatin": "Todi",
+    "melakarta": 8,
+    "arohanam": "S R1 G2 M1 P D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R1 S",
+    "phrases": [
+      "S R1 G2 M1 P D1 N2 Ṡ",
+      "P D1 N2 Ṡ",
+      "G2 M1 P D1 N2 Ṡ"
+    ],
+    "description": {
+      "en": "The 8th melakarta, Hanumatodi: austere and intense, with shuddha rishabham and a strong descending line.",
+      "te": "8వ మేళకర్త (హనుమతోడి); తీవ్ర, గంభీర భావం; శుద్ధ రిషభం, బలమైన అవరోహణ."
+    }
+  },
+  {
+    "id": "mohanam",
+    "nameTe": "మోహనం",
+    "nameLatin": "Mohanam",
+    "melakarta": null,
+    "janyaOf": "kalyani",
+    "arohanam": "S R2 G3 P D2 Ṡ",
+    "avarohanam": "Ṡ D2 P G3 R2 S",
+    "phrases": [
+      "S R2 G3 P D2 Ṡ",
+      "P D2 Ṡ R2 G3",
+      "Ṡ D2 P G3 R2 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Kalyani, open and bright; its phrases move easily between the middle and upper octaves.",
+      "te": "కల్యాణి జన్య పంచస్వర రాగం; ప్రకాశవంతం, సులభంగా ఊర్ధ్వ సప్తకానికి చేరే ప్రయోగాలు."
+    }
+  },
+  {
+    "id": "hindolam",
+    "nameTe": "హిందోళం",
+    "nameLatin": "Hindolam",
+    "melakarta": null,
+    "janyaOf": "natabhairavi",
+    "arohanam": "S G2 M1 D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 M1 G2 S",
+    "phrases": [
+      "S G2 M1 D1 N2 Ṡ",
+      "Ṡ N2 D1 M1 G2 S",
+      "G2 M1 D1 N2 Ṡ"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Natabhairavi, meditative and dark-toned, with no rishabham or panchamam.",
+      "te": "నటభైరవి జన్య పంచస్వర రాగం; ధ్యానపూర్ణం, గాఢ భావం; రిషభ, పంచమ స్వరాలు లేవు."
+    }
+  },
+  {
+    "id": "madhyamavati",
+    "nameTe": "మధ్యమావతి",
+    "nameLatin": "Madhyamavati",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "Ṡ N2 P M1 R2 S",
+      "P N2 Ṡ R2 M1"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Kharaharapriya, auspicious and ringing; often used for mangalam.",
+      "te": "ఖరహరప్రియ జన్య పంచస్వర రాగం; శుభప్రదం, మంగళం కీర్తనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "kapi",
+    "nameTe": "కాపి",
+    "nameLatin": "Kapi",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N2 D2 N2 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 M1 P N3 Ṡ",
+      "P M1 G2 R2 S",
+      "N2 D2 N2 P M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya with a gentle, folksy colour; the descent uses both nishadams.",
+      "te": "ఖరహరప్రియ జన్య రాగం; సౌమ్య, జానపద ఛాయ; అవరోహణలో రెండు నిషాదాలు."
+    }
+  },
+  {
+    "id": "sahana",
+    "nameTe": "సహాన",
+    "nameLatin": "Sahana",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 G3 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D2 N2 Ṡ",
+      "Ṡ N2 D2 P M1 G3 R2 S",
+      "R2 G3 M1 P D2 N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, soft and devotional, with a smooth descent and a characteristic glide to rishabham.",
+      "te": "హరికాంభోజి జన్య రాగం; మృదువైన భక్తి భావం; అవరోహణలో రిషభానికి సున్నిత గమకం."
+    }
+  },
+  {
+    "id": "anandabhairavi",
+    "nameTe": "ఆనందభైరవి",
+    "nameLatin": "Anandabhairavi",
+    "melakarta": null,
+    "janyaOf": "natabhairavi",
+    "arohanam": "S R2 G2 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D2 N2 Ṡ",
+      "Ṡ N2 D2 P M1 G2 R2 S",
+      "G2 M1 P D2 N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Natabhairavi with the same notes as Bhairavi but a more tender, lyrical treatment.",
+      "te": "నటభైరవి జన్య రాగం; భైరవి స్వరాలే అయినా మృదువైన, గేయ భావం."
+    }
+  },
+  {
+    "id": "mukhari",
+    "nameTe": "ముఖారి",
+    "nameLatin": "Mukhari",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P N2 D2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 D2 Ṡ",
+      "P N2 D2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya, plaintive and strong; its phrases often centre on madhyamam and panchamam.",
+      "te": "ఖరహరప్రియ జన్య రాగం; విషాద, బలమైన భావం; మధ్యమ, పంచమ స్వరాలపై ప్రయోగాలు."
+    }
+  },
+  {
+    "id": "sri",
+    "nameTe": "శ్రీ",
+    "nameLatin": "Sri",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 P D2 N2 P M1 R2 G2 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "Ṡ N2 P M1 R2 G2 R2 S",
+      "R2 M1 P N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya, auspicious and ornate, associated with Lakshmi and temple worship.",
+      "te": "ఖరహరప్రియ జన్య రాగం; శుభప్రదం, లక్ష్మీ ఉపాసనతో ముడిపడిన రాగం."
+    }
+  },
+  {
+    "id": "dhanyasi",
+    "nameTe": "ధన్యాసి",
+    "nameLatin": "Dhanyasi",
+    "melakarta": null,
+    "janyaOf": "todi",
+    "arohanam": "S G2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R1 S",
+    "phrases": [
+      "S G2 M1 P N2 Ṡ",
+      "P N2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Todi, with a pentatonic ascent and a full descent; tender and prayerful.",
+      "te": "తోడి జన్య రాగం; ఆరోహణలో పంచస్వరం, అవరోహణలో పూర్ణ స్వరక్రమం; మృదువైన భక్తి."
+    }
+  },
+  {
+    "id": "bowli",
+    "nameTe": "బౌళి",
+    "nameLatin": "Bowli",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 G3 P D1 Ṡ",
+    "avarohanam": "Ṡ N3 D1 P G3 R1 S",
+    "phrases": [
+      "S R1 G3 P D1 Ṡ",
+      "Ṡ N3 D1 P G3 R1 S",
+      "G3 P D1 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, compact and bright, often used for opening pieces and short padams.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; సంక్షిప్త, ప్రకాశవంతం; ఆరంభ కీర్తనలకు అనువైనది."
+    }
+  },
+  {
+    "id": "devagandhari",
+    "nameTe": "దేవగాంధారి",
+    "nameLatin": "Devagandhari",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 M1 P D2 Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P D2 Ṡ",
+      "P D2 Ṡ",
+      "Ṡ N3 D2 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, devotional and wistful, with a distinctive upper-octave nishadam in descent.",
+      "te": "హరికాంభోజి జన్య రాగం; భక్తి, విరహ భావం; అవరోహణలో ఊర్ధ్వ నిషాదం ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "saranga",
+    "nameTe": "సారంగ",
+    "nameLatin": "Saranga",
+    "melakarta": null,
+    "janyaOf": "kalyani",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "Ṡ N2 P M1 R2 S",
+      "P N2 Ṡ R2 M1"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Kalyani, bright and compact; close in shape to Madhyamavati but with a different colour.",
+      "te": "కల్యాణి జన్య పంచస్వర రాగం; ప్రకాశవంతం; మధ్యమావతితో పోలిక ఉన్నా భిన్న ఛాయ."
+    }
+  },
+  {
+    "id": "kedaragowla",
+    "nameTe": "కేదారగౌళ",
+    "nameLatin": "Kedaragowla",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "R2 M1 P D2 N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, warm and lilting, common in padams and bhajans.",
+      "te": "హరికాంభోజి జన్య రాగం; ఆత్మీయ, లయబద్ధ భావం; పదాలు, భజనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "suddhavasantham",
+    "nameTe": "శుద్ధవసంతం",
+    "nameLatin": "Suddhavasantham",
+    "melakarta": null,
+    "arohanam": "S R2 G3 M1 P D2 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D2 N3 Ṡ",
+      "P D2 N3 Ṡ",
+      "G3 M1 P D2 N3 Ṡ"
+    ],
+    "description": {
+      "en": "A bright vasanta raga with shuddha dhaivatam and kakali nishadam; festive and clear.",
+      "te": "శుద్ధ ధైవత, కాకలి నిషాద స్వరాలతో ప్రకాశవంతమైన వసంత రాగం; ఉత్సవ భావం."
+    }
+  },
+  {
+    "id": "kannada-gowla",
+    "nameTe": "కన్నడగౌళ",
+    "nameLatin": "Kannada Gowla",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "Ṡ N2 P M1 G3 R2 S",
+      "P N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, compact and auspicious; often used in short, bright compositions.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; సంక్షిప్త, శుభప్రదం; చిన్న ప్రకాశవంత కీర్తనలలో."
+    }
+  },
+  {
+    "id": "nadanamakriya",
+    "nameTe": "నాదనామక్రియ",
+    "nameLatin": "Nadanamakriya",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P D1 P M1 R1 S",
+    "phrases": [
+      "S R1 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P D1 P M1 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, devotional and direct; the ascent skips gandharam and dhaivatam.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; భక్తి భావం; ఆరోహణలో గాంధార, ధైవత స్వరాలు లేవు."
+    }
+  },
+  {
+    "id": "lalitha",
+    "nameTe": "లలిత",
+    "nameLatin": "Lalitha",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 G3 M1 D1 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D1 M1 G3 R1 S",
+    "phrases": [
+      "S R1 G3 M1 D1 N3 Ṡ",
+      "Ṡ N3 D1 M1 G3 R1 S",
+      "G3 M1 D1 N3 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, graceful and soft; the ascent omits panchamam.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; మృదువైన, సొగసైన భావం; ఆరోహణలో పంచమం లేదు."
+    }
+  },
+  {
+    "id": "samantam",
+    "nameTe": "సామంతం",
+    "nameLatin": "Samantam",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S R2 G3 M1 P D3 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D3 N3 D3 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D3 N3 Ṡ",
+      "P D3 N3 Ṡ",
+      "Ṡ N3 D3 N3 D3 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Shankarabharanam with a high, bright dhaivatam; used in several Annamacharya padams.",
+      "te": "శంకరాభరణం జన్య రాగం; ఉన్నత, ప్రకాశవంత ధైవతం; అనేక అన్నమాచార్య పదాలలో."
+    }
+  },
+  {
+    "id": "padi",
+    "nameTe": "పాడి",
+    "nameLatin": "Padi",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P D1 P M1 R1 S",
+    "phrases": [
+      "S R1 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P D1 P M1 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, austere and devotional; common in processional and temple songs.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; గంభీర, భక్తి భావం; ఉత్సవ, ఆలయ గీతాలలో సాధారణం."
+    }
+  },
+  {
+    "id": "salanganata",
+    "nameTe": "సాలంగనాట",
+    "nameLatin": "Salanganata",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 M1 P D2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P D2 Ṡ",
+      "P D2 Ṡ",
+      "Ṡ N2 D2 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, bright and rhythmic; its phrases sit well in mid-tempo padams.",
+      "te": "హరికాంభోజి జన్య రాగం; ప్రకాశవంతం, లయబద్ధం; మధ్యమ వేగ పదాలకు అనువైనది."
+    }
+  },
+  {
+    "id": "mangalakaushika",
+    "nameTe": "మంగళకౌశిక",
+    "nameLatin": "Mangalakaushika",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 M1 G3 D1 P Ṡ",
+    "avarohanam": "Ṡ N3 D1 P M1 G3 R1 S",
+    "phrases": [
+      "S R1 M1 G3 D1 P Ṡ",
+      "Ṡ N3 D1 P M1 G3 R1 S",
+      "G3 M1 D1 P Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla with an unusual ascent through gandharam and dhaivatam; auspicious in character.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; గాంధార, ధైవతాల ద్వారా ప్రత్యేక ఆరోహణ; శుభప్రద భావం."
+    }
+  },
+  {
+    "id": "gundakriya",
+    "nameTe": "గుండక్రియ",
+    "nameLatin": "Gundakriya",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P D1 P M1 G3 R1 S",
+    "phrases": [
+      "S R1 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P D1 P M1 G3 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, closely related to Padi, with a grave and steady character.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; పాడికి సన్నిహితం; గంభీర, స్థిర భావం."
+    }
+  },
+  {
+    "id": "narayani",
+    "nameTe": "నారాయణి",
+    "nameLatin": "Narayani",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P D2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 R2 S",
+    "phrases": [
+      "S R2 M1 P D2 Ṡ",
+      "P D2 Ṡ",
+      "Ṡ N2 D2 P M1 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya, pentatonic in ascent, with a calm and prayerful colour.",
+      "te": "ఖరహరప్రియ జన్య రాగం; ఆరోహణలో పంచస్వరం; ప్రశాంత, ప్రార్థనా భావం."
+    }
+  },
+  {
+    "id": "varali",
+    "nameTe": "వరాళి",
+    "nameLatin": "Varali",
+    "melakarta": null,
+    "arohanam": "S G1 R1 G1 M2 P D1 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D1 P M2 G1 R1 S",
+    "phrases": [
+      "S G1 R1 G1 M2 P D1 N3 Ṡ",
+      "P D1 N3 Ṡ",
+      "Ṡ N3 D1 P M2 G1 R1 S"
+    ],
+    "description": {
+      "en": "A grave raga with a distinctive oscillation between shuddha rishabham and shuddha gandharam; used for intense, prayerful pieces.",
+      "te": "శుద్ధ రిషభ, శుద్ధ గాంధారాల మధ్య డోలనం ప్రత్యేకం; గంభీర, ప్రార్థనా భావం."
+    }
+  },
+  {
+    "id": "khamas",
+    "nameTe": "ఖమాస్",
+    "nameLatin": "Khamas",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S M1 G3 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S M1 G3 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "G3 M1 P D2 N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, lively and elegant; common in lighter padams, javalis and dance pieces.",
+      "te": "హరికాంభోజి జన్య రాగం; ఉల్లాసం, సొగసు; పదాలు, జావళీలు, నృత్య గీతాలలో సాధారణం."
+    }
+  },
+  {
+    "id": "behag",
+    "nameTe": "బేహాగ్",
+    "nameLatin": "Behag",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S G3 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S G3 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 D2 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Shankarabharanam, lyrical and tender; often sung in the evening.",
+      "te": "శంకరాభరణం జన్య రాగం; గేయ, మృదు భావం; సాయంత్ర సమయానికి అనువైనది."
+    }
+  },
+  {
+    "id": "tilang",
+    "nameTe": "తిలంగ్",
+    "nameLatin": "Tilang",
+    "melakarta": null,
+    "arohanam": "S G3 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 G3 S",
+    "phrases": [
+      "S G3 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N2 P M1 G3 S"
+    ],
+    "description": {
+      "en": "A light, graceful raga with a pentatonic ascent; common in devotional and dance music.",
+      "te": "పంచస్వర ఆరోహణ కలిగిన సున్నిత, ఉల్లాస రాగం; భక్తి, నృత్య సంగీతంలో సాధారణం."
+    }
+  },
+  {
+    "id": "ahiri",
+    "nameTe": "ఆహిరి",
+    "nameLatin": "Ahiri",
+    "melakarta": null,
+    "arohanam": "S R1 M1 P D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G3 R1 S",
+    "phrases": [
+      "S R1 M1 P D1 N2 Ṡ",
+      "P D1 N2 Ṡ",
+      "Ṡ N2 D1 P M1 G3 R1 S"
+    ],
+    "description": {
+      "en": "A raga of tender, plaintive character, often associated with pathos and devotion.",
+      "te": "మృదువైన, విషాద భావం కలిగిన రాగం; భక్తి, కరుణ రసాలలో ప్రయోగం."
+    }
+  },
+  {
+    "id": "saveri",
+    "nameTe": "సావేరి",
+    "nameLatin": "Saveri",
+    "melakarta": null,
+    "arohanam": "S R2 M1 P D2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P D2 Ṡ",
+      "P D2 Ṡ",
+      "Ṡ N2 D2 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A raga of grave sweetness; its ascent is pentatonic and its descent full, with a characteristic gandharam.",
+      "te": "గంభీర మాధుర్యం కలిగిన రాగం; ఆరోహణ పంచస్వరం, అవరోహణ పూర్ణం; గాంధారం ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "kurinji",
+    "nameTe": "కురింజి",
+    "nameLatin": "Kurinji",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S N3 S R2 G3 M1 P D2",
+    "avarohanam": "D2 P M1 G3 R2 S N3 S",
+    "phrases": [
+      "S N3 S R2 G3 M1 P D2",
+      "P D2 P M1 G3 R2 S",
+      "S N3 S R2 G3"
+    ],
+    "description": {
+      "en": "A janya of Shankarabharanam with a distinctive vakra ascent that touches nishadam before rishabham.",
+      "te": "శంకరాభరణం జన్య రాగం; ఆరోహణలో నిషాదం తర్వాత రిషభం వచ్చే వక్ర గతి ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "yamunakalyani",
+    "nameTe": "యమునాకల్యాణి",
+    "nameLatin": "Yamunakalyani",
+    "melakarta": null,
+    "janyaOf": "kalyani",
+    "arohanam": "S R2 G3 P M2 P D2 Ṡ",
+    "avarohanam": "Ṡ D2 P M2 P G3 R2 S",
+    "phrases": [
+      "S R2 G3 P M2 P D2 Ṡ",
+      "P M2 P D2 Ṡ",
+      "Ṡ D2 P M2 P G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Kalyani with a vakra ascent through panchamam and tivra madhyamam; serene and expansive.",
+      "te": "కల్యాణి జన్య రాగం; పంచమ, తీవ్ర మధ్యమాల ద్వారా వక్ర ఆరోహణ; ప్రశాంత, విశాల భావం."
+    }
+  },
+  {
+    "id": "amruthavarshini",
+    "nameTe": "అమృతవర్షిణి",
+    "nameLatin": "Amruthavarshini",
+    "melakarta": null,
+    "janyaOf": "kalyani",
+    "arohanam": "S G3 M2 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P M2 G3 S",
+    "phrases": [
+      "S G3 M2 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P M2 G3 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Kalyani, said to evoke rain; open, bright and meditative.",
+      "te": "కల్యాణి జన్య పంచస్వర రాగం; వర్షాన్ని స్మరింపజేస్తుందని చెబుతారు; ప్రకాశవంతం, ధ్యానపూర్ణం."
+    }
+  },
+  {
+    "id": "shanmukhapriya",
+    "nameTe": "షణ్ముఖప్రియ",
+    "nameLatin": "Shanmukhapriya",
+    "melakarta": 56,
+    "arohanam": "S R2 G2 M2 P D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M2 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M2 P D1 N2 Ṡ",
+      "P D1 N2 Ṡ",
+      "G2 M2 P D1 N2 Ṡ"
+    ],
+    "description": {
+      "en": "The 56th melakarta, heroic and somewhat austere, with tivra madhyamam and shuddha dhaivatam.",
+      "te": "56వ మేళకర్త; వీర, గంభీర భావం; తీవ్ర మధ్యమం, శుద్ధ ధైవతం."
+    }
+  },
+  {
+    "id": "purvikalyani",
+    "nameTe": "పూర్వికల్యాణి",
+    "nameLatin": "Purvikalyani",
+    "melakarta": null,
+    "arohanam": "S R1 G3 M2 P D2 P Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M2 G3 R1 S",
+    "phrases": [
+      "S R1 G3 M2 P D2 P Ṡ",
+      "P D2 P Ṡ",
+      "Ṡ N3 D2 P M2 G3 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Shubhapantuvarali, grave and luminous, with a vakra descent and tivra madhyamam.",
+      "te": "శుభపంతువరాళి జన్య రాగం; గంభీర, ప్రకాశవంత భావం; తీవ్ర మధ్యమం, వక్ర అవరోహణ."
+    }
+  },
+  {
+    "id": "chakravakam",
+    "nameTe": "చక్రవాకం",
+    "nameLatin": "Chakravakam",
+    "melakarta": 16,
+    "arohanam": "S R1 G3 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R1 S",
+    "phrases": [
+      "S R1 G3 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "G3 M1 P D2 N2 Ṡ"
+    ],
+    "description": {
+      "en": "The 16th melakarta, with a bright, open upper half and a distinctive shuddha rishabham.",
+      "te": "16వ మేళకర్త; ప్రకాశవంత ఊర్ధ్వ భాగం; శుద్ధ రిషభం ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "natabhairavi",
+    "nameTe": "నటభైరవి",
+    "nameLatin": "Natabhairavi",
+    "melakarta": 20,
+    "arohanam": "S R2 G2 M1 P D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D1 N2 Ṡ",
+      "P D1 N2 Ṡ",
+      "G2 M1 P D1 N2 Ṡ"
+    ],
+    "description": {
+      "en": "The 20th melakarta, the parent of Bhairavi and Anandabhairavi; grave and dark-toned.",
+      "te": "20వ మేళకర్త; భైరవి, ఆనందభైరవిల మూలం; గంభీర, గాఢ భావం."
+    }
+  },
+  {
+    "id": "keeravani",
+    "nameTe": "కీరవాణి",
+    "nameLatin": "Keeravani",
+    "melakarta": 21,
+    "arohanam": "S R2 G2 M1 P D1 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D1 N3 Ṡ",
+      "P D1 N3 Ṡ",
+      "G2 M1 P D1 N3 Ṡ"
+    ],
+    "description": {
+      "en": "The 21st melakarta, with a sharp upper nishadam and a plaintive, searching character.",
+      "te": "21వ మేళకర్త; ఊర్ధ్వ నిషాదం ప్రత్యేకం; విషాద, అన్వేషణ భావం."
+    }
+  },
+  {
+    "id": "begada",
+    "nameTe": "బేగడ",
+    "nameLatin": "Begada",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S G3 R2 G3 M1 P D2 N2 D2 P Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S G3 R2 G3 M1 P D2 N2 D2 P Ṡ",
+      "P D2 N2 D2 P",
+      "Ṡ N2 D2 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Shankarabharanam with a vakra ascent; majestic and ornamented.",
+      "te": "శంకరాభరణం జన్య రాగం; వక్ర ఆరోహణ; గంభీర, అలంకారపూర్ణ భావం."
+    }
+  },
+  {
+    "id": "saurashtra",
+    "nameTe": "సౌరాష్ట్ర",
+    "nameLatin": "Saurashtra",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 G3 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "G3 M1 P D2 N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, close to its parent but with a soft, devotional treatment.",
+      "te": "హరికాంభోజి జన్య రాగం; మూల రాగానికి సన్నిహితం; మృదువైన భక్తి భావం."
+    }
+  },
+  {
+    "id": "malavi",
+    "nameTe": "మాళవి",
+    "nameLatin": "Malavi",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S R2 G3 M1 P M1 D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 M1 R2 S",
+    "phrases": [
+      "S R2 G3 M1 P M1 D2 N2 Ṡ",
+      "P M1 D2 N2 Ṡ",
+      "Ṡ N2 D2 P M1 G3 M1 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Shankarabharanam with a zig-zag madhyamam; elegant and ornate.",
+      "te": "శంకరాభరణం జన్య రాగం; మధ్యమంలో వక్ర గతి; సొగసైన, అలంకారపూర్ణ భావం."
+    }
+  },
+  {
+    "id": "huseni",
+    "nameTe": "హుసేని",
+    "nameLatin": "Huseni",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 G2 M1 P N2 D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P N2 D2 N2 Ṡ",
+      "P N2 D2 N2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya, with a distinctive oscillation on nishadam and a plaintive tone.",
+      "te": "ఖరహరప్రియ జన్య రాగం; నిషాదంపై డోలనం ప్రత్యేకం; విషాద భావం."
+    }
+  },
+  {
+    "id": "surati",
+    "nameTe": "సురటి",
+    "nameLatin": "Surati",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "P N2 Ṡ",
+      "Ṡ N2 D2 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, expansive and devotional, common in padams and bhajans.",
+      "te": "హరికాంభోజి జన్య రాగం; విశాల, భక్తి భావం; పదాలు, భజనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "desakshi",
+    "nameTe": "దేశాక్షి",
+    "nameLatin": "Desakshi",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "Ṡ N2 P M1 G3 R2 S",
+      "P N2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya, pentatonic and bright, with a direct devotional appeal.",
+      "te": "ఖరహరప్రియ జన్య రాగం; పంచస్వరం, ప్రకాశవంతం; ప్రత్యక్ష భక్తి భావం."
+    }
+  },
+  {
+    "id": "gambhiranata",
+    "nameTe": "గంభీరనాట",
+    "nameLatin": "Gambhiranata",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S G3 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P M1 G3 S",
+    "phrases": [
+      "S G3 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P M1 G3 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Shankarabharanam, grave and stately; often used for processional pieces.",
+      "te": "శంకరాభరణం జన్య పంచస్వర రాగం; గంభీర, గంభీర గతి; ఉత్సవ గీతాలలో సాధారణం."
+    }
+  },
+  {
+    "id": "desalam",
+    "nameTe": "దేశాళం",
+    "nameLatin": "Desalam",
+    "melakarta": null,
+    "arohanam": "S R2 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P M1 G3 R2 S"
+    ],
+    "description": {
+      "en": "A rare janya used in a few Annamacharya padams; bright and compact.",
+      "te": "కొన్ని అన్నమాచార్య పదాలలో వాడే అరుదైన జన్య రాగం; ప్రకాశవంతం, సంక్షిప్తం."
+    }
+  },
+  {
+    "id": "athana",
+    "nameTe": "అఠాన",
+    "nameLatin": "Athana",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 P G3 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "P N2 Ṡ",
+      "Ṡ N2 D2 P M1 P G3 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, bright and rhythmic, often used for opening pieces.",
+      "te": "హరికాంభోజి జన్య రాగం; ప్రకాశవంతం, లయబద్ధం; ఆరంభ కీర్తనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "bhoopalam",
+    "nameTe": "భూపాళం",
+    "nameLatin": "Bhoopalam",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 G2 P D1 Ṡ",
+    "avarohanam": "Ṡ D1 P G2 R1 S",
+    "phrases": [
+      "S R1 G2 P D1 Ṡ",
+      "P D1 Ṡ",
+      "Ṡ D1 P G2 R1 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Mayamalavagowla, compact and auspicious.",
+      "te": "మాయామాళవగౌళ జన్య పంచస్వర రాగం; సంక్షిప్తం, శుభప్రదం."
+    }
+  },
+  {
+    "id": "kanada",
+    "nameTe": "కానడ",
+    "nameLatin": "Kanada",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 G2 M1 D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 G2 M1 R2 S",
+    "phrases": [
+      "S R2 G2 M1 D2 N2 Ṡ",
+      "D2 N2 Ṡ",
+      "Ṡ N2 P M1 G2 M1 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Kharaharapriya, close-grained and devotional, with a distinctive madhyamam.",
+      "te": "ఖరహరప్రియ జన్య రాగం; సన్నిహిత స్వరక్రమం, భక్తి భావం; మధ్యమం ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "nata",
+    "nameTe": "నాట",
+    "nameLatin": "Nata",
+    "melakarta": null,
+    "arohanam": "S R1 G2 M1 P D2 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D2 P M1 G2 R1 S",
+    "phrases": [
+      "S R1 G2 M1 P D2 N2 Ṡ",
+      "P D2 N2 Ṡ",
+      "Ṡ N2 D2 P M1 G2 R1 S"
+    ],
+    "description": {
+      "en": "An old raga of bright, martial character, used in temple and processional music.",
+      "te": "ప్రకాశవంత, వీర భావం కలిగిన పురాతన రాగం; ఆలయ, ఉత్సవ సంగీతంలో."
+    }
+  },
+  {
+    "id": "sindhubhairavi",
+    "nameTe": "సింధుభైరవి",
+    "nameLatin": "Sindhubhairavi",
+    "melakarta": null,
+    "arohanam": "S R2 G2 M1 P D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D1 N2 Ṡ",
+      "P D1 N2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A flexible raga of pathos and devotion, common in bhajans and lighter pieces.",
+      "te": "కరుణ, భక్తి భావాల సరళ రాగం; భజనలు, లలిత గీతాలలో సాధారణం."
+    }
+  },
+  {
+    "id": "dharmavati",
+    "nameTe": "ధర్మవతి",
+    "nameLatin": "Dharmavati",
+    "melakarta": 59,
+    "arohanam": "S R2 G2 M2 P D2 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D2 P M2 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M2 P D2 N3 Ṡ",
+      "P D2 N3 Ṡ",
+      "G2 M2 P D2 N3 Ṡ"
+    ],
+    "description": {
+      "en": "The 59th melakarta, grave and luminous, with tivra madhyamam.",
+      "te": "59వ మేళకర్త; తీవ్ర మధ్యమంతో గంభీర, ప్రకాశవంత భావం."
+    }
+  },
+  {
+    "id": "hamsadhwani",
+    "nameTe": "హంసధ్వని",
+    "nameLatin": "Hamsadhwani",
+    "melakarta": null,
+    "janyaOf": "shankarabharanam",
+    "arohanam": "S R2 G3 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P G3 R2 S",
+    "phrases": [
+      "S R2 G3 P N3 Ṡ",
+      "G3 P N3 Ṡ",
+      "Ṡ N3 P G3 R2 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Shankarabharanam, bright and auspicious, often sung first.",
+      "te": "శంకరాభరణం జన్య పంచస్వర రాగం; ప్రకాశవంతం, శుభప్రదం; మొదట పాడే కీర్తనలలో."
+    }
+  },
+  {
+    "id": "sama",
+    "nameTe": "సామ",
+    "nameLatin": "Sama",
+    "melakarta": null,
+    "janyaOf": "harikambhoji",
+    "arohanam": "S R2 M1 P D2 Ṡ",
+    "avarohanam": "Ṡ D2 P M1 G3 R2 S",
+    "phrases": [
+      "S R2 M1 P D2 Ṡ",
+      "Ṡ D2 P M1 G3 R2 S",
+      "P D2 Ṡ"
+    ],
+    "description": {
+      "en": "A janya of Harikambhoji, gentle and devotional, with a pentatonic ascent.",
+      "te": "హరికాంభోజి జన్య రాగం; మృదువైన, భక్తి భావం; పంచస్వర ఆరోహణ."
+    }
+  },
+  {
+    "id": "ritigowla",
+    "nameTe": "రీతిగౌళ",
+    "nameLatin": "Ritigowla",
+    "melakarta": null,
+    "janyaOf": "natabhairavi",
+    "arohanam": "S R2 G2 M1 P D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 P D1 N2 Ṡ",
+      "P D1 N2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A janya of Natabhairavi, tender and prayerful, with a gentle descent.",
+      "te": "నటభైరవి జన్య రాగం; మృదువైన, ప్రార్థనా భావం; సున్నిత అవరోహణ."
+    }
+  },
+  {
+    "id": "gowla",
+    "nameTe": "గౌళ",
+    "nameLatin": "Gowla",
+    "melakarta": null,
+    "janyaOf": "mayamalavagowla",
+    "arohanam": "S R1 M1 P N3 Ṡ",
+    "avarohanam": "Ṡ N3 P M1 G3 R1 S",
+    "phrases": [
+      "S R1 M1 P N3 Ṡ",
+      "P N3 Ṡ",
+      "Ṡ N3 P M1 G3 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Mayamalavagowla, grave and compact, with an ascent that skips gandharam and dhaivatam.",
+      "te": "మాయామాళవగౌళ జన్య రాగం; గంభీరం, సంక్షిప్తం; ఆరోహణలో గాంధార, ధైవతాలు లేవు."
+    }
+  },
+  {
+    "id": "abhogi",
+    "nameTe": "అభోగి",
+    "nameLatin": "Abhogi",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 G2 M1 D2 Ṡ",
+    "avarohanam": "Ṡ D2 M1 G2 R2 S",
+    "phrases": [
+      "S R2 G2 M1 D2 Ṡ",
+      "D2 Ṡ",
+      "Ṡ D2 M1 G2 R2 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Kharaharapriya, bright and devotional.",
+      "te": "ఖరహరప్రియ జన్య పంచస్వర రాగం; ప్రకాశవంతం, భక్తి భావం."
+    }
+  },
+  {
+    "id": "nagavarali",
+    "nameTe": "నాగవరాళి",
+    "nameLatin": "Nagavarali",
+    "melakarta": null,
+    "janyaOf": "natabhairavi",
+    "arohanam": "S R1 G2 M1 P M1 D1 N2 Ṡ",
+    "avarohanam": "Ṡ N2 D1 P M1 G2 R1 S",
+    "phrases": [
+      "S R1 G2 M1 P M1 D1 N2 Ṡ",
+      "P M1 D1 N2 Ṡ",
+      "Ṡ N2 D1 P M1 G2 R1 S"
+    ],
+    "description": {
+      "en": "A janya of Natabhairavi, sinuous and devotional, with a characteristic turn on madhyamam.",
+      "te": "నటభైరవి జన్య రాగం; వంకర ప్రయోగాలు, భక్తి భావం; మధ్యమంపై ప్రత్యేక మలుపు."
+    }
+  },
+  {
+    "id": "pahadi",
+    "nameTe": "పహాడీ",
+    "nameLatin": "Pahadi",
+    "melakarta": null,
+    "arohanam": "S R2 G3 P D2 Ṡ",
+    "avarohanam": "Ṡ D2 P G3 R2 S",
+    "phrases": [
+      "S R2 G3 P D2 Ṡ",
+      "P D2 Ṡ",
+      "Ṡ D2 P G3 R2 S"
+    ],
+    "description": {
+      "en": "A pentatonic raga of pastoral colour, common in light and devotional music.",
+      "te": "కొండల ఛాయ కలిగిన పంచస్వర రాగం; లలిత, భక్తి సంగీతంలో సాధారణం."
+    }
+  },
+  {
+    "id": "dhenuka",
+    "nameTe": "ధేనుక",
+    "nameLatin": "Dhenuka",
+    "melakarta": 9,
+    "arohanam": "S R1 G2 M1 P D1 N3 Ṡ",
+    "avarohanam": "Ṡ N3 D1 P M1 G2 R1 S",
+    "phrases": [
+      "S R1 G2 M1 P D1 N3 Ṡ",
+      "P D1 N3 Ṡ",
+      "G2 M1 P D1 N3 Ṡ"
+    ],
+    "description": {
+      "en": "The 9th melakarta, rare and austere, with shuddha rishabham and dhaivatam.",
+      "te": "9వ మేళకర్త; అరుదైన, గంభీర రాగం; శుద్ధ రిషభ, ధైవతాలు."
+    }
+  },
+  {
+    "id": "andolika",
+    "nameTe": "అందోళిక",
+    "nameLatin": "Andolika",
+    "melakarta": null,
+    "janyaOf": "kharaharapriya",
+    "arohanam": "S R2 M1 P N2 Ṡ",
+    "avarohanam": "Ṡ N2 P M1 R2 S",
+    "phrases": [
+      "S R2 M1 P N2 Ṡ",
+      "P N2 Ṡ",
+      "Ṡ N2 P M1 R2 S"
+    ],
+    "description": {
+      "en": "A pentatonic janya of Kharaharapriya, gentle and swinging.",
+      "te": "ఖరహరప్రియ జన్య పంచస్వర రాగం; మృదువైన, ఊగే భావం."
+    }
+  }
+]

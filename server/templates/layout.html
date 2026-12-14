@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="<%= it.lang %>" data-base="<%= it.basePath %>">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title><%= it.title %></title>
+    <meta
+      name="description"
+      content="Annamacharya keerthanas with Telugu lyrics, roman transliteration, raga and tala reference, and Hindustani raga notes."
+    />
+    <meta name="theme-color" content="#7a2b2b" />
+    <link rel="manifest" href="<%= it.asset('/manifest.webmanifest') %>" />
+    <link rel="apple-touch-icon" href="<%= it.asset('/icons/apple-touch-icon.png') %>" />
+    <link rel="icon" href="<%= it.asset('/favicon.svg') %>" type="image/svg+xml" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Annamayya" />
+    <link rel="stylesheet" href="<%= it.asset('/assets/app.css') %>" />
+    <script src="<%= it.asset('/vendor/unpoly.js') %>"></script>
+    <script>
+      try {
+        var theme = localStorage.getItem('annamayya.theme');
+        if (!theme) theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    </script>
+  </head>
+  <body>
+    <div class="app" x-data :class="{ 'nav-open': $store.ui.navOpen }">
+      <header class="topbar">
+        <button
+          class="icon-btn menu-btn"
+          type="button"
+          aria-label="<%= it.t('nav.browse') %>"
+          :aria-expanded="$store.ui.navOpen.toString()"
+          @click="$store.ui.toggleNav()"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <a class="brand" href="<%= it.url('/') %>" aria-label="Annamayya home">
+          <span class="brand-mark" aria-hidden="true">అ</span>
+          <span class="brand-text">
+            <strong>Annamayya</strong>
+            <small><%= it.t('brand.tagline') %></small>
+          </span>
+        </a>
+
+        <form
+          class="searchbox"
+          method="get"
+          action="<%= it.url('/search/') %>"
+          up-submit
+          up-history="true"
+          @submit="$store.info.close()"
+        >
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-3.5-3.5"></path>
+          </svg>
+          <input
+            id="search"
+            name="q"
+            type="search"
+            value="<%= it.query %>"
+            placeholder="<%= it.t('search.placeholder') %>"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            aria-label="<%= it.t('search.label') %>"
+            @input.debounce.450ms="if ($el.value.trim().length > 1) $el.form.requestSubmit()"
+          />
+          <kbd class="search-kbd">Ctrl K</kbd>
+        </form>
+
+        <div class="top-actions">
+          <a class="lang-btn" href="<%= it.langSwitchHref %>" aria-label="<%= it.t('lang.switch') %>">
+            <%= it.lang === 'en' ? 'తెలుగు' : 'English' %>
+          </a>
+          <button
+            class="icon-btn"
+            type="button"
+            aria-label="Switch colour theme"
+            title="Switch colour theme"
+            @click="$store.ui.toggleTheme()"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2"></circle>
+              <path d="M12 2v2.4M12 19.6V22M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2 12h2.4M19.6 12H22M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 14.5A8.6 8.6 0 0 1 9.5 3.5a8.6 8.6 0 1 0 11 11Z"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <div id="page" class="shell" up-main="root">
+        <aside id="sidebar" class="sidebar" aria-label="<%= it.t('nav.browse') %>">
+          <%~ it.sidebarHtml %>
+        </aside>
+        <div class="scrim" x-show="$store.ui.navOpen" x-cloak @click="$store.ui.closeNav()"></div>
+        <main id="main" class="main" tabindex="-1"><%~ it.body %></main>
+        <% if (it.songJson) { %>
+          <script type="application/json" id="song-data"><%~ it.songJson %></script>
+        <% } %>
+      </div>
+    </div>
+
+    <dialog id="infoDialog" class="info-dialog" aria-labelledby="infoTitle" x-data>
+      <div class="info-dialog-inner">
+        <header class="info-dialog-head">
+          <div>
+            <p class="eyebrow" x-text="$store.info.kicker"></p>
+            <h2 id="infoTitle" x-text="$store.info.title"></h2>
+          </div>
+          <button class="icon-btn" type="button" aria-label="<%= it.t('common.close') %>" @click="$store.info.close()">✕</button>
+        </header>
+        <div class="info-body" x-html="$store.info.html"></div>
+      </div>
+    </dialog>
+
+    <div
+      id="performLayer"
+      class="perform-layer"
+      x-data
+      x-show="$store.perform.open"
+      x-cloak
+      tabindex="-1"
+      :style="'--perform-size:' + $store.perform.fontSize + 'px'"
+    >
+      <div class="perform-top">
+        <div class="perform-meta">
+          <strong x-text="$store.perform.titleTe"></strong>
+          <span x-text="$store.perform.subtitle"></span>
+        </div>
+        <div class="perform-tools">
+          <button class="perf-btn" type="button" @click="$store.perform.decFont()" aria-label="<%= it.t('perform.smaller') %>">A−</button>
+          <button class="perf-btn" type="button" @click="$store.perform.incFont()" aria-label="<%= it.t('perform.larger') %>">A+</button>
+          <button class="perf-btn" type="button" @click="$store.perform.toggleScript()" x-text="$store.perform.scriptLabel"></button>
+          <button class="perf-btn" type="button" @click="$store.perform.print()" x-text="$store.perform.printLabel"></button>
+          <button class="perf-btn perf-close" type="button" @click="$store.perform.close()" aria-label="<%= it.t('perform.close') %>">✕</button>
+        </div>
+      </div>
+      <div class="perform-body">
+        <template x-for="(verse, index) in $store.perform.verses" :key="index">
+          <div class="perform-verse">
+            <span class="perform-label" x-show="verse.label" x-text="verse.label"></span>
+            <template x-for="(line, lineIndex) in verse.teLines" :key="'te' + lineIndex">
+              <p class="perform-line" lang="te" x-text="line"></p>
+            </template>
+            <template x-for="(line, lineIndex) in verse.latinLines" :key="'la' + lineIndex">
+              <p class="perform-line perform-latin" x-text="line"></p>
+            </template>
+          </div>
+        </template>
+      </div>
+    </div>
+
+
+    <script type="module" src="<%= it.asset('/assets/app.js') %>"></script>
+  </body>
+</html>

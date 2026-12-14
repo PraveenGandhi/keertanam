@@ -1,0 +1,53 @@
+<section class="list-page" x-data x-init="$store.filters.init()">
+  <header class="page-head">
+    <p class="eyebrow"><%= it.countLabel %></p>
+    <h1><%= it.t('list.title') %></h1>
+    <p class="lede"><%= it.t('list.lede') %></p>
+    <button
+      class="btn btn-quiet"
+      type="button"
+      x-show="$store.filters.raga || $store.filters.tala || $store.filters.tag"
+      x-cloak
+      @click="$store.filters.clear()"
+    ><%= it.t('list.clear') %></button>
+  </header>
+
+  <div class="song-list">
+    <% for (const song of it.raw) { %>
+      <article
+        class="song-row"
+        data-raga="<%= song.raga %>"
+        data-tala="<%= song.tala %>"
+        data-tags="<%= song.tags %>"
+        x-show="$store.filters.match($el)"
+      >
+        <div class="song-row-body">
+          <a class="song-row-title" href="<%= song.href %>">
+            <span><%= song.titlePrimary %></span>
+            <span class="song-row-secondary"><%= song.titleSecondary %></span>
+          </a>
+          <p class="song-line te" lang="te"><%= song.firstTe %></p>
+          <p class="song-line latin"><%= song.firstLatin %></p>
+          <div class="chip-row">
+            <button class="chip chip-accent" type="button" data-id="<%= song.raga %>" @click="$store.info.openCarnatic($el.dataset.id)">
+              <%= song.ragaName %>
+            </button>
+            <button class="chip" type="button" data-id="<%= song.tala %>" @click="$store.info.openTala($el.dataset.id)">
+              <%= song.talaName %>
+            </button>
+            <% if (song.multi) { %><span class="chip chip-quiet"><%= song.multi %></span><% } %>
+            <% for (const tag of song.tagsView) { %>
+              <a class="chip chip-quiet" href="<%= it.url('/keerthanas/') %>?tag=<%= encodeURIComponent(tag.id) %>"><%= tag.label %></a>
+            <% } %>
+          </div>
+        </div>
+        <a class="song-row-open" href="<%= song.href %>" aria-hidden="true" tabindex="-1">→</a>
+      </article>
+    <% } %>
+  </div>
+
+  <div class="empty-state" x-show="$store.filters.visibleCount === 0" x-cloak>
+    <h2><%= it.t('list.empty') %></h2>
+    <p><%= it.t('list.emptyBody') %></p>
+  </div>
+</section>

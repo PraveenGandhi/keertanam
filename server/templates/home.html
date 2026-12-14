@@ -1,0 +1,63 @@
+<section class="home">
+  <div class="hero">
+    <p class="eyebrow"><%= it.t('home.eyebrow') %></p>
+    <h1>
+      <span><%= it.t('home.titleA') %></span><br />
+      <em><%= it.t('home.titleB') %></em>
+    </h1>
+    <p class="lede"><%= it.t('home.lede') %></p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="<%= it.url('/keerthanas/') %>"><%= it.t('home.browse') %></a>
+      <button class="btn" type="button" @click="$store.ui.focusSearch()">
+        <span><%= it.t('home.search') %></span>
+        <kbd>/</kbd>
+      </button>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><strong><%= it.stats.keerthanas %></strong><span><%= it.t('home.stats.keerthanas') %></span></div>
+    <div class="stat"><strong><%= it.stats.carnaticRagas %></strong><span><%= it.t('home.stats.ragas') %></span></div>
+    <div class="stat"><strong><%= it.stats.hindustaniRagas %></strong><span><%= it.t('home.stats.hindustani') %></span></div>
+    <div class="stat"><strong><%= it.stats.talas %></strong><span><%= it.t('home.stats.talas') %></span></div>
+  </div>
+
+  <section class="home-section">
+    <div class="section-head">
+      <h2><%= it.t('home.featured') %></h2>
+      <a class="section-link" href="<%= it.url('/keerthanas/') %>"><%= it.t('home.viewAll') %></a>
+    </div>
+    <div class="song-grid">
+      <% for (const song of it.featured) { %>
+        <a class="song-card" href="<%= song.href %>">
+          <span class="song-card-title"><%= song.titlePrimary %></span>
+          <span class="song-card-secondary"><%= song.titleSecondary %></span>
+          <span class="song-card-first te" lang="te"><%= song.firstTe %></span>
+          <span class="song-card-first latin"><%= song.firstLatin %></span>
+          <span class="song-card-meta"><%= song.meta %></span>
+        </a>
+      <% } %>
+    </div>
+  </section>
+
+  <section class="home-section">
+    <div class="section-head">
+      <h2><%= it.t('home.byRaga') %></h2>
+      <span class="section-links">
+        <a class="section-link" href="<%= it.url('/carnatic/') %>"><%= it.t('home.viewAll') %></a>
+        <a class="section-link" href="<%= it.url('/hindustani/') %>"><%= it.t('nav.hindustani') %></a>
+      </span>
+    </div>
+    <div class="raga-grid">
+      <% for (const raga of it.ragas) { %>
+        <button class="raga-card" type="button" data-id="<%= raga.id %>" @click="$store.info.openCarnatic($el.dataset.id)">
+          <span class="raga-card-name"><%= raga.namePrimary %></span>
+          <span class="raga-card-secondary"><%= raga.nameSecondary %></span>
+          <span class="raga-card-meta"><%= raga.meta %></span>
+          <span class="raga-card-scale swara"><%= raga.scale %></span>
+          <span class="raga-card-count"><%= it.t('raga.count', { n: raga.count }) %></span>
+        </button>
+      <% } %>
+    </div>
+  </section>
+</section>

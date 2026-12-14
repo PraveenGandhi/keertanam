@@ -1,0 +1,51 @@
+<section class="search-page" x-data="searchPage" x-init="init()">
+  <header class="page-head">
+    <p class="eyebrow" x-text="countLabel"></p>
+    <h1><%= it.t('search.title') %></h1>
+    <p class="lede"><%= it.t('search.lede') %></p>
+  </header>
+
+  <section class="search-ragas" x-show="hasQuery && ragas.length" x-cloak>
+    <div class="section-head"><h2><%= it.t('common.ragas') %></h2></div>
+    <div class="chip-row">
+      <template x-for="raga in ragas" :key="raga.kind + raga.id">
+        <button class="chip chip-accent" type="button" @click="openRaga(raga.kind, raga.id)">
+          <span x-text="raga.name"></span>
+          <small x-text="raga.meta"></small>
+        </button>
+      </template>
+    </div>
+  </section>
+
+  <section x-show="hasQuery && hits.length" x-cloak>
+    <div class="section-head">
+      <h2><%= it.t('common.keerthanas') %></h2>
+      <span class="count" x-text="countLabel"></span>
+    </div>
+    <div class="song-list">
+      <template x-for="hit in hits" :key="hit.id">
+        <article class="song-row search-hit">
+          <div class="song-row-body">
+            <a class="song-row-title" :href="hit.href">
+              <span x-text="hit.titlePrimary"></span>
+              <span class="song-row-secondary" x-text="hit.titleSecondary"></span>
+            </a>
+            <p class="search-snippet" x-html="hit.snippetHtml"></p>
+            <p class="song-line latin" x-text="hit.meta"></p>
+          </div>
+          <a class="song-row-open" :href="hit.href" aria-hidden="true" tabindex="-1">→</a>
+        </article>
+      </template>
+    </div>
+  </section>
+
+  <div class="empty-state" x-show="hasQuery && !hits.length && !ragas.length" x-cloak>
+    <h2 x-text="emptyLabel"></h2>
+    <p><%= it.t('search.noneHint') %></p>
+  </div>
+
+  <div class="empty-state" x-show="!hasQuery">
+    <h2><%= it.t('search.title') %></h2>
+    <p><%= it.t('search.noneHint') %></p>
+  </div>
+</section>

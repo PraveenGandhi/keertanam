@@ -1,0 +1,25 @@
+<section class="about-page">
+  <header class="page-head">
+    <p class="eyebrow">Annamayya</p>
+    <h1><%= it.t('about.title') %></h1>
+    <p class="lede"><%= it.t('about.lede') %></p>
+  </header>
+
+  <div class="about-grid">
+    <% for (const section of it.sections) { %>
+      <section class="about-card">
+        <h2><%= section.title %></h2>
+        <p><%= section.body %></p>
+      </section>
+    <% } %>
+
+    <section class="about-card">
+      <h2><%= it.t('about.notation') %></h2>
+      <pre class="notation-example">Carnatic   S  R2  G3  M1  P  D2  N3  S'
+Hindustani S  R   G   m   P  D   n   S'</pre>
+      <button class="btn" type="button" @click="$store.info.openNotation()"><%= it.t('about.notation') %></button>
+    </section>
+  </div>
+
+  <p class="about-credits"><%= it.t('about.credits') %></p>
+</section>

@@ -1,0 +1,97 @@
+<div class="sidebar-scroll">
+  <nav class="sidebar-nav" aria-label="<%= it.t('nav.browse') %>">
+    <% for (const link of it.sidebar.links) { %>
+      <a href="<%= link.href %>" class="<%= link.active ? 'is-active' : '' %>">
+        <span><%= link.label %></span>
+      </a>
+    <% } %>
+  </nav>
+
+  <% if (it.sidebar.showFilters) { %>
+    <div class="sidebar-filters">
+      <div class="sidebar-label">
+        <span><%= it.t('list.filters') %></span>
+        <button
+          class="link-btn"
+          type="button"
+          x-show="$store.filters.raga || $store.filters.tala || $store.filters.tag"
+          @click="$store.filters.clear()"
+        ><%= it.t('list.clear') %></button>
+      </div>
+
+      <label class="filter-field">
+        <span><%= it.t('list.raga') %></span>
+        <select :value="$store.filters.raga" @change="$store.filters.set('raga', $event.target.value)">
+          <option value=""><%= it.t('list.allRagas') %></option>
+          <% for (const option of it.sidebar.filters.ragas) { %>
+            <option value="<%= option.value %>"><%= option.label %></option>
+          <% } %>
+        </select>
+      </label>
+
+      <label class="filter-field">
+        <span><%= it.t('list.tala') %></span>
+        <select :value="$store.filters.tala" @change="$store.filters.set('tala', $event.target.value)">
+          <option value=""><%= it.t('list.allTalas') %></option>
+          <% for (const option of it.sidebar.filters.talas) { %>
+            <option value="<%= option.value %>"><%= option.label %></option>
+          <% } %>
+        </select>
+      </label>
+
+      <label class="filter-field">
+        <span><%= it.t('list.tag') %></span>
+        <select :value="$store.filters.tag" @change="$store.filters.set('tag', $event.target.value)">
+          <option value=""><%= it.t('list.allTags') %></option>
+          <% for (const option of it.sidebar.filters.tags) { %>
+            <option value="<%= option.value %>"><%= option.label %></option>
+          <% } %>
+        </select>
+      </label>
+    </div>
+  <% } %>
+
+  <div class="sidebar-label sidebar-list-label">
+    <span><%= it.sidebar.itemsLabel %></span>
+    <% if (it.sidebar.showFilters) { %>
+      <span class="count" x-text="$store.filters.countLabel"><%= it.sidebar.count %></span>
+    <% } else { %>
+      <span class="count"><%= it.sidebar.count %></span>
+    <% } %>
+  </div>
+
+  <nav class="sidebar-list" aria-label="<%= it.sidebar.itemsLabel %>">
+    <% for (const item of it.sidebar.items) { %>
+      <% if (item.href) { %>
+        <a class="side-item <%= item.active ? 'is-active' : '' %>" href="<%= item.href %>">
+          <span class="side-item-main">
+            <span class="side-item-title"><%= item.title %></span>
+            <span class="side-item-sub"><%= item.sub %></span>
+          </span>
+          <% if (item.badge) { %><span class="side-item-badge"><%= item.badge %></span><% } %>
+        </a>
+      <% } else { %>
+        <button
+          class="side-item <%= item.active ? 'is-active' : '' %>"
+          type="button"
+          data-kind="<%= item.ragaKind %>"
+          data-id="<%= item.ragaId %>"
+          @click="$store.info.open($el.dataset.kind, $el.dataset.id)"
+        >
+          <span class="side-item-main">
+            <span class="side-item-title"><%= item.title %></span>
+            <span class="side-item-sub"><%= item.sub %></span>
+          </span>
+          <% if (item.badge) { %><span class="side-item-badge"><%= item.badge %></span><% } %>
+        </button>
+      <% } %>
+    <% } %>
+    <% if (!it.sidebar.items.length) { %>
+      <p class="empty-side"><%= it.sidebar.empty %></p>
+    <% } %>
+  </nav>
+</div>
+
+<div class="sidebar-foot">
+  <span><%= it.sidebar.footer %></span>
+</div>

@@ -1,0 +1,14 @@
+[
+  { "id": "adhyatma", "en": "Spiritual", "te": "ఆధ్యాత్మిక" },
+  { "id": "sringara", "en": "Sringara", "te": "శృంగార" },
+  { "id": "bhakti", "en": "Devotion", "te": "భక్తి" },
+  { "id": "vedanta", "en": "Vedanta", "te": "వేదాంత" },
+  { "id": "venkateswara", "en": "Venkateswara", "te": "వేంకటేశ్వర" },
+  { "id": "tirumala", "en": "Tirumala", "te": "తిరుమల" },
+  { "id": "surrender", "en": "Surrender", "te": "శరణాగతి" },
+  { "id": "praise", "en": "Praise", "te": "స్తుతి" },
+  { "id": "longing", "en": "Longing", "te": "విరహం" },
+  { "id": "lullaby", "en": "Lullaby", "te": "జోలపాట" },
+  { "id": "mangalam", "en": "Mangalam", "te": "మంగళం" },
+  { "id": "humour", "en": "Playful", "te": "హాస్యం" }
+]

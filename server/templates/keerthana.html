@@ -1,0 +1,108 @@
+<article class="reader" x-data="readerPage" x-init="init()" :class="['script-' + scriptMode, 'size-' + fontStep]">
+  <nav class="crumbs" aria-label="Breadcrumb">
+    <a href="<%= it.url('/keerthanas/') %>"><%= it.t('common.keerthanas') %></a>
+    <span aria-hidden="true">/</span>
+    <span x-text="ragaName"><%= it.song.ragaName %></span>
+  </nav>
+
+  <header class="reader-head">
+    <div class="reader-kicker">
+      <button class="chip chip-accent" type="button" @click="openRaga()">
+        <span x-text="ragaName"><%= it.song.ragaName %></span>
+      </button>
+      <button class="chip" type="button" @click="openTala()">
+        <span x-text="talaName"><%= it.song.talaName %></span>
+      </button>
+      <span class="chip chip-quiet"><%= it.t('keerthana.composerName') %></span>
+    </div>
+    <h1>
+      <span class="reader-title-primary"><%= it.song.titlePrimary %></span>
+      <span class="reader-title-secondary"><%= it.song.titleSecondary %></span>
+    </h1>
+    <p class="print-meta"><span x-text="ragaName"><%= it.song.ragaName %></span> · <span x-text="talaName"><%= it.song.talaName %></span></p>
+  </header>
+
+  <div class="reader-bar">
+    <div class="segmented" role="group" aria-label="<%= it.t('keerthana.script') %>">
+      <button type="button" :class="{ 'is-active': scriptMode === 'both' }" :aria-pressed="scriptMode === 'both'" @click="setScript('both')"><%= it.t('keerthana.both') %></button>
+      <button type="button" :class="{ 'is-active': scriptMode === 'telugu' }" :aria-pressed="scriptMode === 'telugu'" @click="setScript('telugu')"><%= it.t('keerthana.telugu') %></button>
+      <button type="button" :class="{ 'is-active': scriptMode === 'latin' }" :aria-pressed="scriptMode === 'latin'" @click="setScript('latin')"><%= it.t('keerthana.latin') %></button>
+    </div>
+
+    <div class="font-tools" role="group" aria-label="Text size">
+      <button type="button" @click="decFont()" aria-label="<%= it.t('perform.smaller') %>">A−</button>
+      <button type="button" @click="incFont()" aria-label="<%= it.t('perform.larger') %>">A+</button>
+    </div>
+
+    <% if (it.song.settings.length > 1) { %>
+      <label class="setting-picker">
+        <span><%= it.t('keerthana.settings') %></span>
+        <select :value="settingIndex" @change="applySetting(Number($event.target.value))">
+          <% it.song.settings.forEach((setting, index) => { %>
+            <option value="<%= index %>"><%= setting.ragaName %> · <%= setting.talaName %><%= setting.tunedBy ? ` · ${setting.tunedBy}` : '' %></option>
+          <% }) %>
+        </select>
+      </label>
+    <% } %>
+    <div class="reader-actions">
+      <button class="btn btn-primary" type="button" @click="openPerform()"><%= it.t('keerthana.perform') %></button>
+      <button class="btn" type="button" @click="print()"><%= it.t('keerthana.print') %></button>
+      <button class="btn btn-quiet" type="button" data-id="<%= it.song.id %>" @click="$store.info.openKeerthana($el.dataset.id)"><%= it.t('keerthana.details') %></button>
+    </div>
+  </div>
+
+  <div class="lyrics">
+    <% for (const verse of it.song.verses) { %>
+      <section class="verse">
+        <% if (verse.label) { %><h2 class="verse-label"><%= verse.label %></h2><% } %>
+        <div class="verse-grid">
+          <div class="verse-col verse-te" x-show="showTelugu">
+            <% for (const line of verse.te) { %><p lang="te"><%= line %></p><% } %>
+          </div>
+          <div class="verse-col verse-latin" x-show="showLatin">
+            <% for (const line of verse.latin) { %><p><%= line %></p><% } %>
+          </div>
+        </div>
+      </section>
+    <% } %>
+  </div>
+
+  <footer class="reader-foot">
+    <div class="chip-row">
+      <% for (const tag of it.song.tags) { %>
+        <a class="chip chip-quiet" href="<%= it.url('/keerthanas/') %>?tag=<%= encodeURIComponent(tag.id) %>"><%= tag.label %></a>
+      <% } %>
+    </div>
+
+    <% if (it.related.length) { %>
+      <section class="reader-related">
+        <div class="section-head">
+          <h2><%= it.relatedTitle %></h2>
+        </div>
+        <div class="related-list">
+          <% for (const song of it.related) { %>
+            <a class="related-card" href="<%= song.href %>">
+              <span><%= song.titlePrimary %></span>
+              <small><%= song.meta %></small>
+            </a>
+          <% } %>
+        </div>
+      </section>
+    <% } %>
+
+    <nav class="reader-pager" aria-label="Keerthana navigation">
+      <% if (it.previous) { %>
+        <a class="pager-link" href="<%= it.previous.href %>">
+          <span><%= it.t('keerthana.prev') %></span>
+          <strong><%= it.previous.title %></strong>
+        </a>
+      <% } else { %><span></span><% } %>
+      <% if (it.next) { %>
+        <a class="pager-link pager-next" href="<%= it.next.href %>">
+          <span><%= it.t('keerthana.next') %></span>
+          <strong><%= it.next.title %></strong>
+        </a>
+      <% } else { %><span></span><% } %>
+    </nav>
+  </footer>
+</article>

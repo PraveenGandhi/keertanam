@@ -1,0 +1,715 @@
+[
+  {
+    "id": "yaman",
+    "nameLatin": "Yaman",
+    "nameHi": "यमन",
+    "nameTe": "యమన్",
+    "thaat": "Kalyan",
+    "aroh": "S R G M′ P D N S′",
+    "avroh": "S′ N D P M′ G R S",
+    "vadi": "G",
+    "samvadi": "N",
+    "pakad": [
+      "N R G M′ P",
+      "P M′ G R S"
+    ],
+    "time": {
+      "en": "Evening",
+      "te": "సాయంత్రం"
+    },
+    "description": {
+      "en": "The first raga of the evening, serene and expansive, with tivra madhyam and a strong upward pull.",
+      "te": "సాయంత్రపు మొదటి రాగం; తీవ్ర మధ్యమంతో ప్రశాంత, విశాల భావం."
+    }
+  },
+  {
+    "id": "bhairav",
+    "nameLatin": "Bhairav",
+    "nameHi": "भैरव",
+    "nameTe": "భైరవ్",
+    "thaat": "Bhairav",
+    "aroh": "S r G M P d N S′",
+    "avroh": "S′ N d P M G r S",
+    "vadi": "r",
+    "samvadi": "d",
+    "pakad": [
+      "G r S",
+      "d P M G r S"
+    ],
+    "time": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "description": {
+      "en": "A grave morning raga with komal rishab and dhaivat; its slow oscillation on rishab is unmistakable.",
+      "te": "కోమల రిషభ, ధైవతాలతో గంభీర ఉదయ రాగం; రిషభంపై నెమ్మది డోలనం ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "bhairavi",
+    "nameLatin": "Bhairavi",
+    "nameHi": "भैरवी",
+    "nameTe": "భైరవి",
+    "thaat": "Bhairavi",
+    "aroh": "S r g M P d n S′",
+    "avroh": "S′ n d P M g r S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M P d n S′",
+      "S′ n d P M g r S"
+    ],
+    "time": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "description": {
+      "en": "A complete, compassionate raga used to close a concert; all four komal swaras give it its depth.",
+      "te": "సభను ముగించే కరుణామయ రాగం; నాలుగు కోమల స్వరాలతో గాఢత."
+    }
+  },
+  {
+    "id": "bhimpalasi",
+    "nameLatin": "Bhimpalasi",
+    "nameHi": "भीमपलासी",
+    "nameTe": "భీంపలాసి",
+    "thaat": "Kafi",
+    "aroh": "n S g M P n S′",
+    "avroh": "S′ n D P M g R S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "n S g M",
+      "P M g R S"
+    ],
+    "time": {
+      "en": "Afternoon",
+      "te": "మధ్యాహ్నం"
+    },
+    "description": {
+      "en": "A tender afternoon raga with a pentatonic ascent and a full, poignant descent.",
+      "te": "మృదువైన మధ్యాహ్న రాగం; పంచస్వర ఆరోహణ, భావపూర్ణ అవరోహణ."
+    }
+  },
+  {
+    "id": "bageshri",
+    "nameLatin": "Bageshri",
+    "nameHi": "बागेश्री",
+    "nameTe": "బాగేశ్రీ",
+    "thaat": "Kafi",
+    "aroh": "S g M D n S′",
+    "avroh": "S′ n D M g R S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "D n S′",
+      "M g R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A night raga of longing and intimacy, with a soft, floating upper nishad.",
+      "te": "రాత్రి రాగం; ఆత్మీయత, విరహ భావం; ఊర్ధ్వ నిషాదంలో సున్నితత్వం."
+    }
+  },
+  {
+    "id": "darbari-kanada",
+    "nameLatin": "Darbari Kanada",
+    "nameHi": "दरबारी कानड़ा",
+    "nameTe": "దర్బారి కానడ",
+    "thaat": "Asavari",
+    "aroh": "S R g M P d n S′",
+    "avroh": "S′ d n P M P g M R S",
+    "vadi": "R",
+    "samvadi": "P",
+    "pakad": [
+      "d n P",
+      "M P g M R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A majestic raga of the durbar, with a slow, ornamented gait and a deep komal dhaivat.",
+      "te": "రాజసభ రాగం; నెమ్మది, అలంకారపూర్ణ గతి; గాఢ కోమల ధైవతం."
+    }
+  },
+  {
+    "id": "kafi",
+    "nameLatin": "Kafi",
+    "nameHi": "काफी",
+    "nameTe": "కాఫీ",
+    "thaat": "Kafi",
+    "aroh": "S R g M P D n S′",
+    "avroh": "S′ n D P M g R S",
+    "vadi": "P",
+    "samvadi": "S",
+    "pakad": [
+      "S R g M P",
+      "M g R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A warm, folk-coloured raga with komal gandhar and nishad; common in thumri and bhajan.",
+      "te": "జానపద ఛాయ కలిగిన ఆత్మీయ రాగం; కోమల గాంధార, నిషాదాలు; ఠుమ్రీ, భజనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "khamaj",
+    "nameLatin": "Khamaj",
+    "nameHi": "खमाज",
+    "nameTe": "ఖమాజ్",
+    "thaat": "Khamaj",
+    "aroh": "S G M P D N S′",
+    "avroh": "S′ n D P M G R S",
+    "vadi": "G",
+    "samvadi": "N",
+    "pakad": [
+      "G M P D N S′",
+      "D P M G R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A graceful raga with both nishads; it moves easily between devotional and lighter moods.",
+      "te": "రెండు నిషాదాలతో సొగసైన రాగం; భక్తి, లలిత భావాల మధ్య సులభంగా కదులుతుంది."
+    }
+  },
+  {
+    "id": "todi",
+    "nameLatin": "Todi",
+    "nameHi": "तोड़ी",
+    "nameTe": "తోడి",
+    "thaat": "Todi",
+    "aroh": "S r g M′ P d N S′",
+    "avroh": "S′ N d P M′ g r S",
+    "vadi": "d",
+    "samvadi": "g",
+    "pakad": [
+      "r g M′ P",
+      "d N S′"
+    ],
+    "time": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "description": {
+      "en": "A morning raga of intense yearning, with tivra madhyam and three komal swaras.",
+      "te": "తీవ్ర మధ్యమం, మూడు కోమల స్వరాలతో తీవ్ర ఆర్తి ఉదయ రాగం."
+    }
+  },
+  {
+    "id": "multani",
+    "nameLatin": "Multani",
+    "nameHi": "मुल्तानी",
+    "nameTe": "ముల్తానీ",
+    "thaat": "Todi",
+    "aroh": "S g M′ P N S′",
+    "avroh": "S′ N d P M′ g r S",
+    "vadi": "P",
+    "samvadi": "S",
+    "pakad": [
+      "g M′ P N S′",
+      "N d P M′ g"
+    ],
+    "time": {
+      "en": "Afternoon",
+      "te": "మధ్యాహ్నం"
+    },
+    "description": {
+      "en": "A compact afternoon raga with an open ascent and a characteristic slide from nishad to dhaivat.",
+      "te": "సంక్షిప్త మధ్యాహ్న రాగం; విశాల ఆరోహణ; నిషాదం నుండి ధైవతానికి సరుకు ప్రత్యేకం."
+    }
+  },
+  {
+    "id": "malkauns",
+    "nameLatin": "Malkauns",
+    "nameHi": "मलकौंस",
+    "nameTe": "మల్కౌన్స్",
+    "thaat": "Bhairavi",
+    "aroh": "S g M d n S′",
+    "avroh": "S′ n d M g S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M d n S′",
+      "n d M g S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A pentatonic night raga, dark and meditative, with no rishab or pancham.",
+      "te": "పంచస్వర రాత్రి రాగం; గాఢ, ధ్యానపూర్ణం; రిషభ, పంచమ స్వరాలు లేవు."
+    }
+  },
+  {
+    "id": "desh",
+    "nameLatin": "Desh",
+    "nameHi": "देश",
+    "nameTe": "దేశ్",
+    "thaat": "Khamaj",
+    "aroh": "S R M P N S′",
+    "avroh": "S′ n D P M G R S",
+    "vadi": "R",
+    "samvadi": "P",
+    "pakad": [
+      "R M P N S′",
+      "S′ n D P"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A lyrical raga of the monsoon and the homeland, with a bright upper ascent.",
+      "te": "వర్షం, స్వదేశ భావాల గేయ రాగం; ప్రకాశవంత ఊర్ధ్వ ఆరోహణ."
+    }
+  },
+  {
+    "id": "kedar",
+    "nameLatin": "Kedar",
+    "nameHi": "केदार",
+    "nameTe": "కేదార్",
+    "thaat": "Kalyan",
+    "aroh": "S M M′ P D N S′",
+    "avroh": "S′ N D P M′ M R S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "M M′ P D P",
+      "M′ M R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "An old, auspicious raga with both madhyams; its phrases turn gracefully around the two M-swaras.",
+      "te": "రెండు మధ్యమాలతో పురాతన, శుభప్రద రాగం; మధ్యమాల చుట్టూ సొగసైన ప్రయోగాలు."
+    }
+  },
+  {
+    "id": "marwa",
+    "nameLatin": "Marwa",
+    "nameHi": "मारवा",
+    "nameTe": "మార్వా",
+    "thaat": "Marwa",
+    "aroh": "S r G M′ D N S′",
+    "avroh": "S′ N D M′ G r S",
+    "vadi": "G",
+    "samvadi": "N",
+    "pakad": [
+      "G M′ D N S′",
+      "D M′ G r S"
+    ],
+    "time": {
+      "en": "Sunset",
+      "te": "సూర్యాస్తమయం"
+    },
+    "description": {
+      "en": "A sunset raga with an unstable, searching quality; pancham is absent and the upper tetrachord dominates.",
+      "te": "సూర్యాస్తమయ రాగం; అస్థిర, అన్వేషణ భావం; పంచమం లేదు; ఊర్ధ్వ భాగం ప్రధానం."
+    }
+  },
+  {
+    "id": "puriya-dhanashree",
+    "nameLatin": "Puriya Dhanashree",
+    "nameHi": "पूरिया धनाश्री",
+    "nameTe": "పూరియా ధనాశ్రీ",
+    "thaat": "Purvi",
+    "aroh": "S r G M′ P d N S′",
+    "avroh": "S′ N d P M′ G r S",
+    "vadi": "P",
+    "samvadi": "r",
+    "pakad": [
+      "r G M′ P",
+      "P d N S′"
+    ],
+    "time": {
+      "en": "Sunset",
+      "te": "సూర్యాస్తమయం"
+    },
+    "description": {
+      "en": "A grave sunset raga with komal rishab and dhaivat and a slow, prayerful unfolding.",
+      "te": "గంభీర సూర్యాస్తమయ రాగం; కోమల రిషభ, ధైవతాలు; నెమ్మది ప్రార్థనా విస్తరణ."
+    }
+  },
+  {
+    "id": "shree",
+    "nameLatin": "Shree",
+    "nameHi": "श्री",
+    "nameTe": "శ్రీ",
+    "thaat": "Purvi",
+    "aroh": "S r M′ P N S′",
+    "avroh": "S′ N d P M′ G r S",
+    "vadi": "r",
+    "samvadi": "P",
+    "pakad": [
+      "r M′ P N S′",
+      "N d P M′ r S"
+    ],
+    "time": {
+      "en": "Evening",
+      "te": "సాయంత్రం"
+    },
+    "description": {
+      "en": "A raga of majesty and devotion, with a characteristic touch of rishab and a strong upper nishad.",
+      "te": "రాజసం, భక్తి భావం కలిగిన రాగం; రిషభ స్పర్శ, బలమైన ఊర్ధ్వ నిషాదం."
+    }
+  },
+  {
+    "id": "hansdhwani",
+    "nameLatin": "Hansdhwani",
+    "nameHi": "हंसध्वनि",
+    "nameTe": "హంసధ్వని",
+    "thaat": "Bilawal",
+    "aroh": "S R G P N S′",
+    "avroh": "S′ N P G R S",
+    "vadi": "G",
+    "samvadi": "N",
+    "pakad": [
+      "G P N S′",
+      "N P G R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A bright pentatonic raga, often played at the opening of a concert.",
+      "te": "ప్రకాశవంత పంచస్వర రాగం; సభ ఆరంభంలో సాధారణం."
+    }
+  },
+  {
+    "id": "durga",
+    "nameLatin": "Durga",
+    "nameHi": "दुर्गा",
+    "nameTe": "దుర్గా",
+    "thaat": "Bilawal",
+    "aroh": "S R M P D S′",
+    "avroh": "S′ D P M R S",
+    "vadi": "R",
+    "samvadi": "P",
+    "pakad": [
+      "S R M P D S′",
+      "D P M R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A clear pentatonic raga with no gandhar or nishad, bright and devotional.",
+      "te": "గాంధార, నిషాదాలు లేని పంచస్వర రాగం; ప్రకాశవంతం, భక్తి భావం."
+    }
+  },
+  {
+    "id": "bihag",
+    "nameLatin": "Bihag",
+    "nameHi": "बिहाग",
+    "nameTe": "బీహాగ్",
+    "thaat": "Bilawal",
+    "aroh": "S G M P N S′",
+    "avroh": "S′ N D P M G R S",
+    "vadi": "G",
+    "samvadi": "N",
+    "pakad": [
+      "G M P N S′",
+      "N D P M G"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A sweet night raga with an ascent that skips rishab and dhaivat and a full descent.",
+      "te": "మధుర రాత్రి రాగం; ఆరోహణలో రిషభ, ధైవతాలు లేవు; అవరోహణ పూర్ణం."
+    }
+  },
+  {
+    "id": "kirwani",
+    "nameLatin": "Kirwani",
+    "nameHi": "किरवानी",
+    "nameTe": "కిర్వాణి",
+    "thaat": "Asavari",
+    "aroh": "S R g M P d n S′",
+    "avroh": "S′ n d P M g R S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M P d n S′",
+      "n d P M g R S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A borrowed raga of intense colour, with komal gandhar, dhaivat and nishad but shuddha rishab.",
+      "te": "తీవ్ర ఛాయ కలిగిన రాగం; కోమల గాంధార, ధైవత, నిషాదాలు; శుద్ధ రిషభం."
+    }
+  },
+  {
+    "id": "pilu",
+    "nameLatin": "Pilu",
+    "nameHi": "पीलू",
+    "nameTe": "పీలూ",
+    "thaat": "Kafi",
+    "aroh": "S R g M P D n S′",
+    "avroh": "S′ n D P M g R S",
+    "vadi": "G",
+    "samvadi": "N",
+    "pakad": [
+      "g M P D n S′",
+      "n D P M g"
+    ],
+    "time": {
+      "en": "Afternoon",
+      "te": "మధ్యాహ్నం"
+    },
+    "description": {
+      "en": "A light, flexible raga used for thumri and folk-inflected pieces; its komal notes are freely mixed.",
+      "te": "ఠుమ్రీ, జానపద ఛాయ గీతాలలో వాడే లలిత, మృదు రాగం; కోమల స్వరాల స్వేచ్ఛా ప్రయోగం."
+    }
+  },
+  {
+    "id": "pahadi",
+    "nameLatin": "Pahadi",
+    "nameHi": "पहाड़ी",
+    "nameTe": "పహాడీ",
+    "thaat": "Bilawal",
+    "aroh": "S R G P D S′",
+    "avroh": "S′ D P G R S",
+    "vadi": "G",
+    "samvadi": "D",
+    "pakad": [
+      "G P D S′",
+      "D P G R S"
+    ],
+    "time": {
+      "en": "Afternoon",
+      "te": "మధ్యాహ్నం"
+    },
+    "description": {
+      "en": "A simple, pastoral pentatonic raga of hills and longing, common in light and film music.",
+      "te": "కొండలు, విరహ భావాల సరళ పంచస్వర రాగం; లలిత, చలనచిత్ర సంగీతంలో సాధారణం."
+    }
+  },
+  {
+    "id": "tilak-kamod",
+    "nameLatin": "Tilak Kamod",
+    "nameHi": "तिलक कामोद",
+    "nameTe": "తిలక్ కామోద్",
+    "thaat": "Khamaj",
+    "aroh": "S R G M P D N S′",
+    "avroh": "S′ N D P M G R S",
+    "vadi": "R",
+    "samvadi": "P",
+    "pakad": [
+      "R G M P",
+      "P D N S′"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A graceful raga with a vakra phrase around gandhar and madhyam; devotional and lyrical.",
+      "te": "గాంధార, మధ్యమాల చుట్టూ వక్ర ప్రయోగాలు కలిగిన సొగసైన రాగం; భక్తి, గేయ భావం."
+    }
+  },
+  {
+    "id": "bhoopali",
+    "nameLatin": "Bhoopali",
+    "nameHi": "भूपाली",
+    "nameTe": "భూపాలి",
+    "thaat": "Bilawal",
+    "aroh": "S R G P D S′",
+    "avroh": "S′ D P G R S",
+    "vadi": "G",
+    "samvadi": "D",
+    "pakad": [
+      "G P D S′",
+      "D P G R S"
+    ],
+    "time": {
+      "en": "Evening",
+      "te": "సాయంత్రం"
+    },
+    "description": {
+      "en": "A pentatonic evening raga of clarity and calm, with no madhyam or nishad.",
+      "te": "మధ్యమ, నిషాదాలు లేని పంచస్వర సాయంత్ర రాగం; స్పష్టత, ప్రశాంతత."
+    }
+  },
+  {
+    "id": "brindavani-sarang",
+    "nameLatin": "Brindavani Sarang",
+    "nameHi": "बृंदावनी सारंग",
+    "nameTe": "బృందావనీ సారంగ్",
+    "thaat": "Kafi",
+    "aroh": "S R M P N S′",
+    "avroh": "S′ N P M R S",
+    "vadi": "R",
+    "samvadi": "P",
+    "pakad": [
+      "R M P N S′",
+      "N P M R S"
+    ],
+    "time": {
+      "en": "Afternoon",
+      "te": "మధ్యాహ్నం"
+    },
+    "description": {
+      "en": "A pentatonic afternoon raga with a warm, devotional colour and no gandhar or dhaivat.",
+      "te": "గాంధార, ధైవతాలు లేని పంచస్వర మధ్యాహ్న రాగం; ఆత్మీయ, భక్తి ఛాయ."
+    }
+  },
+  {
+    "id": "miyan-ki-malhar",
+    "nameLatin": "Miyan ki Malhar",
+    "nameHi": "मियाँ की मल्हार",
+    "nameTe": "మియాన్ కి మల్హార్",
+    "thaat": "Kafi",
+    "aroh": "S R g M P D n S′",
+    "avroh": "S′ n D P M g R S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M P D n S′",
+      "n D P M g"
+    ],
+    "time": {
+      "en": "Monsoon night",
+      "te": "వర్షాకాల రాత్రి"
+    },
+    "description": {
+      "en": "A monsoon raga of rain and longing, with slow oscillations on the komal notes.",
+      "te": "వర్షం, విరహ భావాల రాగం; కోమల స్వరాలపై నెమ్మది డోలనాలు."
+    }
+  },
+  {
+    "id": "jaunpuri",
+    "nameLatin": "Jaunpuri",
+    "nameHi": "जौनपुरी",
+    "nameTe": "జౌన్పురి",
+    "thaat": "Asavari",
+    "aroh": "S R g M P d n S′",
+    "avroh": "S′ n d P M g R S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M P d n S′",
+      "n d P M g"
+    ],
+    "time": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "description": {
+      "en": "A morning raga of prayerful gravity, close to Asavari but with a softer descent.",
+      "te": "ప్రార్థనా గాంభీర్యం కలిగిన ఉదయ రాగం; ఆసావరికి సన్నిహితం; మృదువైన అవరోహణ."
+    }
+  },
+  {
+    "id": "asavari",
+    "nameLatin": "Asavari",
+    "nameHi": "आसावरी",
+    "nameTe": "ఆసావరి",
+    "thaat": "Asavari",
+    "aroh": "S R g M P d n S′",
+    "avroh": "S′ n d P M g R S",
+    "vadi": "d",
+    "samvadi": "g",
+    "pakad": [
+      "g M P d n S′",
+      "d n S′"
+    ],
+    "time": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "description": {
+      "en": "A grave morning raga with three komal swaras; its phrases often centre on dhaivat.",
+      "te": "మూడు కోమల స్వరాలతో గంభీర ఉదయ రాగం; ధైవతం చుట్టూ ప్రయోగాలు."
+    }
+  },
+  {
+    "id": "jog",
+    "nameLatin": "Jog",
+    "nameHi": "जोग",
+    "nameTe": "జోగ్",
+    "thaat": "Kafi",
+    "aroh": "S g M P n S′",
+    "avroh": "S′ n P M g S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M P n S′",
+      "n P M g S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A pentatonic night raga with a blues-like colour from komal gandhar and nishad.",
+      "te": "కోమల గాంధార, నిషాదాలతో ప్రత్యేక ఛాయ కలిగిన పంచస్వర రాత్రి రాగం."
+    }
+  },
+  {
+    "id": "ahir-bhairav",
+    "nameLatin": "Ahir Bhairav",
+    "nameHi": "अहीर भैरव",
+    "nameTe": "అహిర్ భైరవ్",
+    "thaat": "Bhairav",
+    "aroh": "S r G M P D n S′",
+    "avroh": "S′ n D P M G r S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "G M P D n S′",
+      "n D P M G r S"
+    ],
+    "time": {
+      "en": "Morning",
+      "te": "ఉదయం"
+    },
+    "description": {
+      "en": "A morning raga that blends Bhairav’s komal rishab with a Kafi-like descent.",
+      "te": "భైరవ్ కోమల రిషభాన్ని కాఫీ ఛాయ అవరోహణతో కలిపే ఉదయ రాగం."
+    }
+  },
+  {
+    "id": "chandrakauns",
+    "nameLatin": "Chandrakauns",
+    "nameHi": "चंद्रकौंस",
+    "nameTe": "చంద్రకౌన్స్",
+    "thaat": "Bhairavi",
+    "aroh": "S g M d n S′",
+    "avroh": "S′ n d M g S",
+    "vadi": "M",
+    "samvadi": "S",
+    "pakad": [
+      "g M d n S′",
+      "n d M g S"
+    ],
+    "time": {
+      "en": "Night",
+      "te": "రాత్రి"
+    },
+    "description": {
+      "en": "A pentatonic night raga, austere and moonlit, with no rishab or pancham.",
+      "te": "రిషభ, పంచమాలు లేని పంచస్వర రాత్రి రాగం; గంభీర, చంద్రకాంత భావం."
+    }
+  }
+]

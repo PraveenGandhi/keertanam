@@ -1,0 +1,18 @@
+<section class="catalog-page">
+  <header class="page-head">
+    <p class="eyebrow"><%= it.t('raga.countRagas', { n: it.ragas.length }) %></p>
+    <h1><%= it.t('raga.title') %></h1>
+    <p class="lede"><%= it.t('raga.lede') %></p>
+  </header>
+  <div class="raga-grid raga-grid-large">
+    <% for (const raga of it.ragas) { %>
+      <button class="raga-card" type="button" data-id="<%= raga.id %>" @click="$store.info.openCarnatic($el.dataset.id)">
+        <span class="raga-card-name"><%= raga.namePrimary %></span>
+        <span class="raga-card-secondary"><%= raga.nameSecondary %></span>
+        <span class="raga-card-meta"><%= raga.meta %></span>
+        <span class="raga-card-scale swara"><%= raga.scale %></span>
+        <span class="raga-card-count"><%= it.t('raga.count', { n: raga.count }) %></span>
+      </button>
+    <% } %>
+  </div>
+</section>

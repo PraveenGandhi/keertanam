@@ -1,0 +1,29 @@
+{
+  "name": "annamacharya-keerthanas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Annamacharya keerthanas with Telugu lyrics, transliteration, raga and tala reference, Hindustani ragas, and offline reading.",
+  "scripts": {
+    "dev": "concurrently -k -n client,pages,preview \"vite build --watch\" \"tsx watch scripts/export-static.ts\" \"tsx scripts/serve-dist.ts\"",
+    "build:client": "vite build",
+    "build:pages": "tsx scripts/export-static.ts",
+    "build": "npm run validate && npm run typecheck && npm run build:client && npm run build:pages",
+    "validate": "tsx scripts/validate-data.ts",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "preview": "tsx scripts/serve-dist.ts"
+  },
+  "dependencies": {
+    "alpinejs": "^3.17.6",
+    "eta": "^4.6.1",
+    "unpoly": "^3.15.0"
+  },
+  "devDependencies": {
+    "@types/alpinejs": "^3.17.0",
+    "@types/node": "^26.6.11",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

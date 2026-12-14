@@ -1,0 +1,82 @@
+[
+  {
+    "id": "adi",
+    "name": { "en": "Adi", "te": "ఆది" },
+    "matras": 8,
+    "angas": "4 + 2 + 2",
+    "description": {
+      "en": "The most common Carnatic tala: chatushra-jati triputa, one laghu and two drutams.",
+      "te": "అత్యంత సాధారణ కర్ణాటక తాళం: చతుశ్ర జాతి త్రిపుట, ఒక లఘువు మరియు రెండు దృతాలు."
+    }
+  },
+  {
+    "id": "rupaka",
+    "name": { "en": "Rupaka", "te": "రూపకం" },
+    "matras": 6,
+    "angas": "2 + 4",
+    "description": {
+      "en": "Chatushra-jati rupaka: a drutam followed by a chatushra laghu.",
+      "te": "చతుశ్ర జాతి రూపకం: దృతం తరువాత చతుశ్ర లఘువు."
+    }
+  },
+  {
+    "id": "misra-chapu",
+    "name": { "en": "Misra Chapu", "te": "మిశ్ర చాపు" },
+    "matras": 7,
+    "angas": "3 + 2 + 2",
+    "description": {
+      "en": "A seven-beat chapu tala, common in padams and slower compositions.",
+      "te": "ఏడు మాత్రల చాపు తాళం; పదాలు, నెమ్మది కీర్తనలలో సాధారణం."
+    }
+  },
+  {
+    "id": "khanda-chapu",
+    "name": { "en": "Khanda Chapu", "te": "ఖండ చాపు" },
+    "matras": 5,
+    "angas": "2 + 2 + 1",
+    "description": {
+      "en": "A five-beat chapu tala with a characteristic quick final beat.",
+      "te": "ఐదు మాత్రల చాపు తాళం; చివరి మాత్రలో వేగం దాని ప్రత్యేకత."
+    }
+  },
+  {
+    "id": "jhampa",
+    "name": { "en": "Jhampa", "te": "ఝంప" },
+    "matras": 10,
+    "angas": "7 + 1 + 2",
+    "description": {
+      "en": "Mishra-jati jhampa unless a jati is specified; a laghu, an anudrutam and a drutam.",
+      "te": "జాతి చెప్పకపోతే మిశ్ర జాతి ఝంప; లఘువు, అనుదృతం, దృతం."
+    }
+  },
+  {
+    "id": "triputa",
+    "name": { "en": "Triputa", "te": "త్రిపుట" },
+    "matras": 7,
+    "angas": "3 + 2 + 2",
+    "description": {
+      "en": "Tishra-jati triputa, a seven-beat cycle.",
+      "te": "తిశ్ర జాతి త్రిపుట, ఏడు మాత్రల చక్రం."
+    }
+  },
+  {
+    "id": "ata",
+    "name": { "en": "Ata", "te": "అట" },
+    "matras": 14,
+    "angas": "5 + 5 + 2 + 2",
+    "description": {
+      "en": "A fourteen-beat tala of two khanda laghus and two drutams.",
+      "te": "రెండు ఖండ లఘువులు, రెండు దృతాలతో పద్నాలుగు మాత్రల తాళం."
+    }
+  },
+  {
+    "id": "eka",
+    "name": { "en": "Eka", "te": "ఏక" },
+    "matras": 4,
+    "angas": "4",
+    "description": {
+      "en": "Tishra-jati eka tala, a single four-beat laghu.",
+      "te": "తిశ్ర జాతి ఏక తాళం, ఒకే నాలుగు మాత్రల లఘువు."
+    }
+  }
+]
